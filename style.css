@@ -1,0 +1,105 @@
+/* General Page Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #5e7cbd, #96c839, #ff6a88);
+  color: white;
+  text-align: center;
+  padding: 5px;
+  font-size: 22px;
+  font-weight: 200;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #5571b2, #98596c);
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: auto;
+  font-size: 14px;
+}
+
+/* Quiz Container */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.quiz-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Options */
+.options button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border: 2px solid #9cb59d;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.options button:hover {
+  background: #6b956c;
+  color: white;
+}
+
+/* Next Button */
+.btn-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+#nextBtn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #60a0ac;
+  color: #fff;
+  font-weight: 600;
+  display: none;
+  transition: background 0.3s;
+}
+
+#nextBtn:hover {
+  background: #e68900;
+}
+
+#result {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #2c3e50;
+}
